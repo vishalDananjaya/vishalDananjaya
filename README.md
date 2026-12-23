@@ -17,10 +17,10 @@
 
 ---
 
-- 🔭 **Currently Working on:** Learning Management System (Sri Lanka) & Web-based projects.
+- 🔭 **Currently Working on:** Generative AI Chatbot.
 - ⚙️ **Focusing on:** AI Driven Web & System.
 - 🚀 **Learning:** Software Development, Web Development & Artificial Intelligance.
-- 🎯 **Goal:** To become a professional **AI Engineer**.
+- 🎯 **Goal:** A World with  **Human & AI Synergy**.
 
 ---
 
